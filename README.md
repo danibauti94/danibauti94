@@ -149,6 +149,16 @@ The home lab is primarily a **learning and experimentation environment**, while 
 
 ---
 
+## 🏅 Certifications
+
+<a href="https://www.credential.net/2f208079-ddd9-4d4d-afd1-b71038d81b83">
+  <img src="https://api.accredible.com/v1/credentials/0o69yk0h/artifact/certificate?artifact_format=png&variant=medium" alt="OpenAI Academy - Apply AI at Work Pathway Completion" width="420" />
+</a>
+
+**[Apply AI at Work Pathway Completion](https://www.credential.net/2f208079-ddd9-4d4d-afd1-b71038d81b83)** — OpenAI Academy (Dec 2026) · [Verifiable credential](https://www.credential.net/2f208079-ddd9-4d4d-afd1-b71038d81b83)
+
+---
+
 ## 🔗 Find Me
 
 <p align="center">
