@@ -159,6 +159,14 @@ The home lab is primarily a **learning and experimentation environment**, while 
 
 ---
 
+<a href="https://www.credential.net/60d9e761-b1db-4d17-af25-8b754a8be5a3">
+  <img src="https://api.accredible.com/v1/credentials/sxfp8h0z/artifact/certificate?artifact_format=png&variant=medium" alt="OpenAI Academy - Build with AI - Codex Pathway Completion" width="420" />
+</a>
+
+**[Build with AI - Codex Pathway Completion](https://www.credential.net/60d9e761-b1db-4d17-af25-8b754a8be5a3)** — OpenAI Academy (Dec 2026) · [Verifiable credential](https://www.credential.net/60d9e761-b1db-4d17-af25-8b754a8be5a3)
+
+---
+
 ## 🔗 Find Me
 
 <p align="center">
