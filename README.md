@@ -153,27 +153,36 @@ The home lab is primarily a **learning and experimentation environment**, while 
 
 <table>
   <tr>
-    <td align="center" valign="top">
-      <a href="https://www.credential.net/2f208079-ddd9-4d4d-afd1-b71038d81b83">
-        <img src="https://api.accredible.com/v1/credentials/0o69yk0h/artifact/certificate?artifact_format=png&variant=medium" alt="OpenAI Academy - Apply AI at Work Pathway Completion" width="240" />
-      </a>
-      <br/>
-      <sub><b>Apply AI at Work Pathway Completion</b><br/>OpenAI Academy · Dec 2026<br/><a href="https://www.credential.net/2f208079-ddd9-4d4d-afd1-b71038d81b83">Verifiable credential</a></sub>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://www.credential.net/60d9e761-b1db-4d17-af25-8b754a8be5a3">
-        <img src="https://api.accredible.com/v1/credentials/sxfp8h0z/artifact/certificate?artifact_format=png&variant=medium" alt="OpenAI Academy - Build with AI - Codex Pathway Completion" width="240" />
-      </a>
-      <br/>
-      <sub><b>Build with AI - Codex Pathway Completion</b><br/>OpenAI Academy · Dec 2026<br/><a href="https://www.credential.net/60d9e761-b1db-4d17-af25-8b754a8be5a3">Verifiable credential</a></sub>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://www.credential.net/b03f1b77-1a49-496f-b767-9a3a410a5bae">
-        <img src="https://api.accredible.com/v1/credentials/5kzl5gho/artifact/certificate?artifact_format=png&variant=medium" alt="OpenAI Academy - Build With AI - OpenAI API Pathway Completion" width="240" />
-      </a>
-      <br/>
-      <sub><b>Build With AI - OpenAI API Pathway Completion</b><br/>OpenAI Academy · Dec 2026<br/><a href="https://www.credential.net/b03f1b77-1a49-496f-b767-9a3a410a5bae">Verifiable credential</a></sub>
-    </td>
+      <td align="center" valign="top">
+        <a href="https://www.credential.net/2f208079-ddd9-4d4d-afd1-b71038d81b83">
+          <img src="https://api.accredible.com/v1/credentials/0o69yk0h/artifact/certificate?artifact_format=png&variant=medium" alt="OpenAI Academy - Apply AI at Work Pathway Completion" width="260" />
+        </a>
+        <br/>
+        <sub><b>Apply AI at Work Pathway Completion</b><br/>OpenAI Academy · Dec 2026<br/><a href="https://www.credential.net/2f208079-ddd9-4d4d-afd1-b71038d81b83">Verifiable credential</a></sub>
+      </td>
+      <td align="center" valign="top">
+        <a href="https://www.credential.net/60d9e761-b1db-4d17-af25-8b754a8be5a3">
+          <img src="https://api.accredible.com/v1/credentials/sxfp8h0z/artifact/certificate?artifact_format=png&variant=medium" alt="OpenAI Academy - Build with AI - Codex Pathway Completion" width="260" />
+        </a>
+        <br/>
+        <sub><b>Build with AI - Codex Pathway Completion</b><br/>OpenAI Academy · Dec 2026<br/><a href="https://www.credential.net/60d9e761-b1db-4d17-af25-8b754a8be5a3">Verifiable credential</a></sub>
+      </td>
+  </tr>
+  <tr>
+      <td align="center" valign="top">
+        <a href="https://www.credential.net/b03f1b77-1a49-496f-b767-9a3a410a5bae">
+          <img src="https://api.accredible.com/v1/credentials/5kzl5gho/artifact/certificate?artifact_format=png&variant=medium" alt="OpenAI Academy - Build With AI - OpenAI API Pathway Completion" width="260" />
+        </a>
+        <br/>
+        <sub><b>Build With AI - OpenAI API Pathway Completion</b><br/>OpenAI Academy · Dec 2026<br/><a href="https://www.credential.net/b03f1b77-1a49-496f-b767-9a3a410a5bae">Verifiable credential</a></sub>
+      </td>
+      <td align="center" valign="top">
+        <a href="https://www.credential.net/58fe81cc-ba1b-487a-948e-2e03573106bd">
+          <img src="https://api.accredible.com/v1/credentials/q0c8nade/artifact/badge?artifact_format=png&variant=medium" alt="OpenAI Academy - AI Leadership" width="260" />
+        </a>
+        <br/>
+        <sub><b>AI Leadership</b><br/>OpenAI Academy · Dec 2026<br/><a href="https://www.credential.net/58fe81cc-ba1b-487a-948e-2e03573106bd">Verifiable credential</a></sub>
+      </td>
   </tr>
 </table>
 
